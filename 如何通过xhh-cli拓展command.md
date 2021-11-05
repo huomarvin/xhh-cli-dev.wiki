@@ -48,23 +48,23 @@ touch db.json routes.json
   "command": {
     "results": [
       {
-        "command": "init"，
-        "commandContent": "init"，
+        "command": "init",
+        "commandContent": "init",
         "options": [
           {
-            "flags": "-f， --force"，
+            "flags": "-f， --force",
             "description": "是否强制初始化"
           }
-        ]，
-        "description": "初始化一个项目"，
-        "packageName": "@xhh-cli-dev/init"，
+        ],
+        "description": "初始化一个项目",
+        "packageName": "@xhh-cli-dev/init",
         "packageVersion": "latest"
-      }，
+      },
       {
-        "command": "kill"，
-        "commandContent": "kill <port>"，
-        "description": "删掉对应端口号的进程"，
-        "packageName": "@xhh-cli-dev/kill"，
+        "command": "kill",
+        "commandContent": "kill <port>",
+        "description": "删掉对应端口号的进程",
+        "packageName": "@xhh-cli-dev/kill",
         "packageVersion": "latest"
       }
     ]
@@ -96,10 +96,10 @@ json-server db.json --routes routes.json --watch
 
 ```json
 {
-  "command": "publish"，
-  "commandContent": "publish"，
-  "description": "构建并发布项目到远程"，
-  "packageName": "@xhh-cli-dev/publish"，
+  "command": "publish",
+  "commandContent": "publish",
+  "description": "构建并发布项目到远程",
+  "packageName": "@xhh-cli-dev/publish",
   "packageVersion": "latest"
 }
 ```
